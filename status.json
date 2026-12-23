@@ -1,6 +1,6 @@
 {
-  "week": "2026-12-14",
-  "cancelled": false,
-  "winterDay": "sat",
+  "week": "2026-12-21",
+  "cancelled": true,
+  "winterDay": "both",
   "message": ""
 }
